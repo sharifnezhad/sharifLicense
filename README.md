@@ -1,7 +1,7 @@
 # SharifLicense — WordPress License Management Plugin | پلاگین مدیریت لایسنس وردپرس
 
-> **Secure license key management and verification system for WordPress plugins, themes, and software.**
-> **سیستم امن مدیریت و اعتبارسنجی لایسنس برای پلاگین، قالب و نرم‌افزارهای وردپرس.**
+> **Secure license key management and verification system for any software, plugin, or theme — managed from your WordPress site.**
+> **سیستم امن مدیریت و اعتبارسنجی لایسنس برای هر نوع نرم‌افزار، پلاگین یا قالب — مدیریت شده از سایت وردپرسی شما.**
 
 [![WordPress](https://img.shields.io/badge/WordPress-Compatible-blue?logo=wordpress)](https://wordpress.org)
 [![PHP](https://img.shields.io/badge/PHP-7.4%2B-purple?logo=php)](https://php.net)
@@ -12,7 +12,7 @@
 
 ## 🌐 English
 
-SharifLicense is a **free, open-source WordPress plugin** that gives you full control over license key generation, management, and validation. Whether you're selling WordPress plugins, themes, WHMCS modules, or any custom software — SharifLicense provides a secure REST API to verify licenses by **key, domain, IP address, and expiry date**.
+SharifLicense is a **free, open-source WordPress plugin** that gives you full control over license key generation, management, and validation. Whether you're selling WordPress plugins, themes, desktop applications, web software, or any other product — SharifLicense provides a secure REST API to verify licenses by **key, domain, IP address, and expiry date**. Your customers can use any reseller software or billing system they prefer; SharifLicense simply validates the license on your end.
 
 ### Why SharifLicense?
 
@@ -34,7 +34,7 @@ SharifLicense is a **free, open-source WordPress plugin** that gives you full co
 | Secure Storage | License key, domain, and IP stored with AES-256-CBC encryption |
 | REST API | Single POST endpoint for real-time license validation |
 | Secret Key Auth | Endpoint protected by a per-site secret key |
-| WHMCS Ready | Compatible with WHMCS module license checks |
+| Universal | Works with any software, app, plugin, or service your resellers sell |
 
 ### 📦 Installation
 
@@ -140,7 +140,7 @@ sharif-license/
 
 ## 🇮🇷 فارسی
 
-**SharifLicense** یک **پلاگین رایگان و متن‌باز وردپرس** برای **مدیریت و اعتبارسنجی لایسنس** است. اگر پلاگین، قالب وردپرس، ماژول WHMCS یا هر نرم‌افزار دیگری می‌فروشید، این پلاگین یک **API امن** در اختیار شما قرار می‌دهد تا لایسنس‌ها را بر اساس **کلید، دامنه، IP و تاریخ انقضا** اعتبارسنجی کنید.
+**SharifLicense** یک **پلاگین رایگان و متن‌باز وردپرس** برای **مدیریت و اعتبارسنجی لایسنس** است. اگر پلاگین، قالب وردپرس، اپلیکیشن دسکتاپ، نرم‌افزار تحت وب یا هر محصول دیجیتال دیگری می‌فروشید، این پلاگین یک **API امن** در اختیار شما قرار می‌دهد تا لایسنس‌ها را بر اساس **کلید، دامنه، IP و تاریخ انقضا** اعتبارسنجی کنید. نمایندگان شما می‌توانند از هر نرم‌افزار فروش یا صورت‌حساب‌دهی که می‌خواهند استفاده کنند؛ SharifLicense فقط لایسنس را از سمت شما تأیید می‌کند.
 
 ### چرا SharifLicense؟
 
@@ -162,7 +162,7 @@ sharif-license/
 | ذخیره‌سازی امن | رمزنگاری AES-256-CBC برای تمام داده‌های حساس |
 | REST API | یک endpoint برای اعتبارسنجی آنی لایسنس |
 | احراز هویت | محافظت endpoint با کلید مخفی اختصاصی هر سایت |
-| سازگار با WHMCS | قابل استفاده در ماژول‌های WHMCS |
+| همه‌منظوره | قابل استفاده برای هر نوع نرم‌افزار، اپلیکیشن، پلاگین یا سرویسی که نمایندگانتان می‌فروشند |
 
 ### 📦 نصب
 
@@ -244,4 +244,4 @@ Pull requests are welcome. For major changes, please open an issue first.
 
 ---
 
-**Keywords:** WordPress license management plugin, license key validation, WordPress plugin license system, WHMCS license manager, پلاگین مدیریت لایسنس وردپرس, سیستم لایسنس وردپرس, اعتبارسنجی لایسنس, مدیریت کلید لایسنس, پلاگین لایسنس فارسی, license manager WordPress, self-hosted license server
+**Keywords:** WordPress license management plugin, license key validation, WordPress plugin license system, self-hosted license server, license manager for any software, پلاگین مدیریت لایسنس وردپرس, سیستم لایسنس وردپرس, اعتبارسنجی لایسنس, مدیریت کلید لایسنس, پلاگین لایسنس فارسی, سیستم لایسنس برای نرم‌افزار, license manager WordPress, universal software license manager
